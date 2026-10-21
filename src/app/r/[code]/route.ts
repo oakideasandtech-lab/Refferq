@@ -52,9 +52,21 @@ export async function GET(
     const websiteUrl = settings?.websiteUrl;
 
     // Validate redirect target to prevent open redirect attacks
-    const targetUrl = (rawTarget && isAllowedRedirectUrl(rawTarget, appUrl, websiteUrl))
+    let targetUrl = (rawTarget && isAllowedRedirectUrl(rawTarget, appUrl, websiteUrl))
       ? rawTarget
       : websiteUrl || appUrl; // Fallback to program website or app URL
+
+    // If targetUrl points to apex auth hub without a specific path, route directly to /register for signups
+    try {
+      const parsedTarget = new URL(targetUrl);
+      if (
+        (parsedTarget.hostname === 'auth.pulseisp.com' || parsedTarget.hostname.startsWith('auth.')) &&
+        (parsedTarget.pathname === '/' || parsedTarget.pathname === '')
+      ) {
+        parsedTarget.pathname = '/register';
+        targetUrl = parsedTarget.toString();
+      }
+    } catch (_e) {}
 
     // Find affiliate by referral code using Prisma
     const affiliate = await prisma.affiliate.findUnique({
