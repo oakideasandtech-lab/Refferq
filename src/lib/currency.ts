@@ -3,7 +3,10 @@ import { prisma } from './prisma';
 const CURRENCY_SYMBOLS: Record<string, string> = {
   'NGN': '₦',
   'KES': 'KSh ',
+  'UGX': 'USh ',
   'GHS': '₵',
+  'ZAR': 'R ',
+  'TZS': 'TSh ',
   'USD': '$',
   'EUR': '€',
   'GBP': '£',
