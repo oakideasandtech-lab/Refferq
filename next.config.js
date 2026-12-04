@@ -1,3 +1,5 @@
+const { withPostHogConfig } = require('@posthog/nextjs-config');
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   // Output standalone build for Docker deployments
@@ -14,4 +16,15 @@ const nextConfig = {
   },
 };
 
-module.exports = nextConfig;
+module.exports =
+  process.env.POSTHOG_API_KEY && process.env.POSTHOG_PROJECT_ID
+    ? withPostHogConfig(nextConfig, {
+        personalApiKey: process.env.POSTHOG_API_KEY,
+        envId: process.env.POSTHOG_PROJECT_ID,
+        host: 'https://us.posthog.com',
+        sourcemaps: {
+          enabled: true,
+          deleteAfterUpload: true,
+        },
+      })
+    : nextConfig;
