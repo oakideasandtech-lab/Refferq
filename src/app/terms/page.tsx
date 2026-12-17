@@ -32,14 +32,14 @@ export default function TermsPage() {
               <FileText className="h-6 w-6 text-primary" />
               PulseISP Affiliate Partner Agreement
             </CardTitle>
-            <p className="text-xs text-muted-foreground">Last updated: August 29, 2026</p>
+            <p className="text-xs text-muted-foreground">Last updated: December 17, 2026</p>
           </CardHeader>
           <CardContent className="space-y-6 text-sm text-foreground leading-relaxed">
             
             <section className="space-y-2">
               <h3 className="text-base font-semibold">1. Enrollment in the Partner Network</h3>
               <p className="text-muted-foreground">
-                By registering as an Affiliate Partner with {COMPANY_NAME} ("Company"), you agree to abide by these terms. {COMPANY_NAME} reserves the right to review, approve, or reject any affiliate application at its sole discretion.
+                By registering as an Affiliate Partner with {COMPANY_NAME} (&ldquo;Company&rdquo;), you agree to abide by these terms. {COMPANY_NAME} reserves the right to review, approve, or reject any affiliate application at its sole discretion.
               </p>
             </section>
 
@@ -51,18 +51,19 @@ export default function TermsPage() {
             </section>
 
             <section className="space-y-2">
-              <h3 className="text-base font-semibold">3. Commission Structure & Eligibility</h3>
+              <h3 className="text-base font-semibold">3. Commission Structure, Eligibility & Clawbacks</h3>
               <ul className="list-disc pl-5 space-y-1 text-muted-foreground">
                 <li>Commissions are earned on qualifying paid subscriptions as defined by your active program terms (e.g. 10% - 15%).</li>
                 <li>Self-referrals (signing up for PulseISP using your own referral link) are strictly prohibited and will result in commission forfeiture and account suspension.</li>
                 <li>Commissions mature after a standard verification period to allow for refund windows.</li>
+                <li>If a referred subscription is refunded, reversed, or subject to a chargeback, the associated commission will be cancelled or offset against future payouts.</li>
               </ul>
             </section>
 
             <section className="space-y-2">
-              <h3 className="text-base font-semibold">4. Minimum Payout Thresholds & Payments</h3>
+              <h3 className="text-base font-semibold">4. Minimum Payout Thresholds, Payments & Taxes</h3>
               <p className="text-muted-foreground">
-                Payouts are issued monthly once your available balance reaches your active program’s minimum threshold (e.g., ₦5,000 for Nigeria, KSh 2,500 for Kenya, or $50 for Global). Payment details must be accurately entered in your partner settings.
+                Payouts are issued monthly once your available balance reaches your active program’s minimum threshold (e.g., ₦5,000 for Nigeria, KSh 2,500 for Kenya, or $50 for Global). Payment details must be accurately entered in your partner settings. You are solely responsible for reporting and paying any income taxes, VAT, or other statutory levies applicable to your affiliate earnings in your jurisdiction.
               </p>
             </section>
 
@@ -74,9 +75,23 @@ export default function TermsPage() {
             </section>
 
             <section className="space-y-2">
-              <h3 className="text-base font-semibold">6. Termination</h3>
+              <h3 className="text-base font-semibold">6. Independent Contractor Relationship</h3>
               <p className="text-muted-foreground">
-                Either party may terminate this agreement at any time. {COMPANY_NAME} reserves the right to suspend or terminate accounts engaging in fraudulent activity without prior notice.
+                You participate in the Affiliate Program strictly as an independent contractor. Nothing in this Agreement creates an employment, agency, partnership, or joint venture relationship, and you have no authority to make representations or bind {COMPANY_NAME} to any obligation.
+              </p>
+            </section>
+
+            <section className="space-y-2">
+              <h3 className="text-base font-semibold">7. Termination</h3>
+              <p className="text-muted-foreground">
+                Either party may terminate this agreement at any time. {COMPANY_NAME} reserves the right to suspend or terminate accounts engaging in fraudulent activity or breach of these terms without prior notice, with forfeiture of unpaid commissions earned through prohibited conduct.
+              </p>
+            </section>
+
+            <section className="space-y-2">
+              <h3 className="text-base font-semibold">8. Governing Law</h3>
+              <p className="text-muted-foreground">
+                This Agreement is governed by the laws of the Federal Republic of Nigeria, and any disputes shall be resolved in the courts of competent jurisdiction in Lagos, Nigeria.
               </p>
             </section>
 
